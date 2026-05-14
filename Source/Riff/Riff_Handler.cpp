@@ -1783,8 +1783,8 @@ bool Riff_Handler::Remove_Chunk_Internal(const string &Field)
         Chunks->Global->ds64=NULL;
         Chunks->Global->IsRF64=false;
 
-        Chunks->Modify(Elements::WAVE, Elements::WAVE_ds64, NULL);
-        Chunks->Modify(Elements::WAVE, Elements::WAVE_data, NULL);
+        Chunks->Modify(Elements::WAVE, Elements::WAVE_ds64, 0x00000000);
+        Chunks->Modify(Elements::WAVE, Elements::WAVE_data, 0x00000000);
         Chunks->Subs[0]->Subs[0]->Chunk.Header.Name=Elements::WAVE_JUNK;
         Chunks->Subs[0]->Chunk.Header.List=Elements::RIFF;
 
