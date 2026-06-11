@@ -109,7 +109,7 @@ distribution.
 #elif defined(__unix__) && defined(__x86_64__) && defined(__GLIBC__)
 	#define TIXML_FSEEK fseeko64
 	#define TIXML_FTELL ftello64
-#elif defined(__unix__) && && defined(__x86_64__) && !defined(__GLIBC__)
+#elif defined(__unix__) && defined(__x86_64__) && !defined(__GLIBC__)
 // Recent musl libc does not need 64 suffixes anymore
 	#define TIXML_FSEEK fseeko
 	#define TIXML_FTELL ftello
